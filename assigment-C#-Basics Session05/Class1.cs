@@ -15,6 +15,16 @@ namespace assigment_C__Basics_Session05
         // Q3: Add a public string Title; field to Book.
         public string Title = "Clean Code";
 
+        // Q4: Declare an enum Genre { Fiction, NonFiction, Science }.
+        public enum Genre
+        {
+            Fiction,
+            NonFiction,
+            Science
+        }
+
+        public Genre BookGenre { get; set; }
+
 
 
     }
