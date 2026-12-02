@@ -16,15 +16,23 @@
             // Add an internal int copiesInStock = 5; field to Book.
             // Print it from Main. Does it compile? Why?
 
-            Book book = new Book();
+            //Book book = new Book();
 
-            Console.WriteLine(book.copiesInStock);
+            //Console.WriteLine(book.copiesInStock);
 
             // Output: 5
             // It compiles because internal allows access
             // within the same assembly.
             #endregion
 
+            #region Q3
+            // Add a public string Title; field to Book.
+            // Set it and print it from Main.
+
+            Book book = new Book();
+
+            Console.WriteLine(book.Title);
+            #endregion
         }
     }
 }
