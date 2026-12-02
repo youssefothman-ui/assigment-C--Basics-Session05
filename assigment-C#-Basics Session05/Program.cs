@@ -49,9 +49,20 @@
             // Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
 
 
-            Console.WriteLine((int)Book.Genre.Fiction);
-            Console.WriteLine((int)Book.Genre.NonFiction);
-            Console.WriteLine((int)Book.Genre.Science);
+            //Console.WriteLine((int)Book.Genre.Fiction);
+            //Console.WriteLine((int)Book.Genre.NonFiction);
+            //Console.WriteLine((int)Book.Genre.Science);
+            #endregion
+
+
+            #region Q6
+            // Given int genreNumber = 1;, cast it into a Genre value and print the result.
+
+            int genreNumber = 1;
+            Book.Genre genre = (Book.Genre)genreNumber;
+
+            Console.WriteLine(genre);
+            
             #endregion
         }
     }
