@@ -12,6 +12,19 @@
             // Error: password is private and cannot be accessed outside Book.
             #endregion
 
+            #region Q2
+            // Add an internal int copiesInStock = 5; field to Book.
+            // Print it from Main. Does it compile? Why?
+
+            Book book = new Book();
+
+            Console.WriteLine(book.copiesInStock);
+
+            // Output: 5
+            // It compiles because internal allows access
+            // within the same assembly.
+            #endregion
+
         }
     }
 }
